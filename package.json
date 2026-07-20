@@ -35,7 +35,7 @@
     "@vitejs/plugin-react": "^5.0.3",
     "@vitest/browser-playwright": "^4.0.18",
     "@vitest/coverage-v8": "^4.0.18",
-    "commitizen": "^4.3.1",
+    "commitizen": "^4.3.2",
     "cz-conventional-changelog": "^3.3.0",
     "eslint": "^9.36.0",
     "eslint-config-prettier": "^10.1.8",
@@ -59,12 +59,12 @@
     "stylelint": "^17.3.0",
     "stylelint-config-standard": "^40.0.0",
     "stylelint-order": "^7.0.1",
-    "vite": "^7.1.7",
+    "vite": "^7.3.5",
     "vite-plugin-html": "^3.2.2",
     "vite-plugin-image-optimizer": "^2.0.3",
     "vite-plugin-markdown": "^2.0.0-2",
     "vite-plugin-readable-classnames": "^1.5.3",
-    "vitest": "^4.0.18"
+    "vitest": "^4.1.0"
   },
   "lint-staged": {
     "./src/**/*.css": [
